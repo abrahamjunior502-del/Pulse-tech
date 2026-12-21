@@ -19,11 +19,17 @@ jobs:
         run: |
           mkdir -p /tmp/pulse-tech-store
           unzip -o pulse-tech-store.zip -d /tmp/pulse-tech-store
-          cp -a /tmp/pulse-tech-store/. .
+          SOURCE=/tmp/pulse-tech-store/pulse-tech-store
+          test -f "$SOURCE/index.html"
+          test -f "$SOURCE/js/app.js"
+          test -f "$SOURCE/js/config.js"
+          test -f "$SOURCE/js/products.js"
+          test -f "$SOURCE/css/style.css"
+          cp -a "$SOURCE/." .
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if ! git diff --cached --quiet; then
-            git commit -m "Extract complete Pulse Tech storefront"
+            git commit -m "Place storefront assets at repository root"
             git push origin HEAD:storefront-structure
           fi
