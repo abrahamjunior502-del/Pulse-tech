@@ -1,0 +1,29 @@
+name: Extract Pulse Tech storefront
+on:
+  push:
+    branches:
+      - storefront-structure
+    paths:
+      - pulse-tech-store.zip
+      - .github/workflows/extract-storefront.yml
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: storefront-structure
+      - name: Extract storefront files
+        run: |
+          mkdir -p /tmp/pulse-tech-store
+          unzip -o pulse-tech-store.zip -d /tmp/pulse-tech-store
+          cp -a /tmp/pulse-tech-store/. .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Extract complete Pulse Tech storefront"
+            git push origin HEAD:storefront-structure
+          fi
