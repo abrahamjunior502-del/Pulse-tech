@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse Tech - Phones, accessories and spare parts in Juba</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="banner" id="banner"></div>
+<header><div class="logo"><svg viewBox="0 0 34 18" aria-hidden="true"><path d="M1 9h8l3-7 5 14 4-9h12" fill="none" stroke="#ff4d5e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Pulse Tech</div><button class="cartbtn" id="open">Cart (<span id="count2">0</span>)</button></header>
+<section class="hero"><h1>Phones, accessories and spare parts</h1><p>Smartphones, chargers, earbuds, power banks, repair parts and computer accessories. <span id="city"></span>.</p></section>
+<div class="bar"><div id="chips" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+<select id="sort" aria-label="Sort"><option value="">Featured</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select>
+<input id="q" type="search" placeholder="Search products" aria-label="Search products"></div>
+<div class="count" id="count"></div>
+<main class="grid" id="grid"></main>
+<section class="more"><div><h2>Questions</h2>
+<details><summary>How do I know a part fits my phone?</summary><p>Send us your phone model on WhatsApp and we confirm the part before you pay.</p></details>
+<details><summary>How do I pay and get my order?</summary><p>Send your order by WhatsApp or the form. We confirm price and stock, then arrange payment and delivery or pickup.</p></details>
+<details><summary>Are the prices final?</summary><p>Prices on this preview are estimates and will be updated. We confirm the final price before you pay.</p></details></div>
+<div><h2>Contact us</h2><form id="cf"><input name="name" placeholder="Your name" required><input name="phone" placeholder="Phone number" required><textarea name="message" rows="3" placeholder="What do you need?" required></textarea><button class="em" type="submit">Send message</button><button class="wa" type="button" id="cw">Chat on WhatsApp</button><div class="msg" id="cm" role="status"></div></form></div></section>
+<footer>Pulse Tech - Juba, South Sudan</footer>
+<a class="fab" id="fab" target="_blank" rel="noopener">WhatsApp us</a>
+<div class="shade" id="shade"></div><div id="modal" role="dialog" aria-modal="true"></div>
+<aside id="drawer" aria-label="Cart"><button class="close" id="close" aria-label="Close cart">&times;</button><h2>Your cart</h2><div id="lines"></div><div class="total"><span>Total</span><span id="total"></span></div>
+<form id="f"><input name="name" placeholder="Your name" required><input name="phone" placeholder="Phone number" required><textarea name="note" rows="2" placeholder="Address or note (optional)"></textarea><button type="button" class="wa" id="wa">Order on WhatsApp</button><button type="submit" class="em">Send order by form</button><div class="msg" id="msg" role="status"></div></form></aside>
+<script src="js/config.js"></script><script src="js/products.js"></script><script src="js/app.js"></script>
+</body></html>

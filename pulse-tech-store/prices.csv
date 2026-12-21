@@ -1,0 +1,52 @@
+sku,name,description,category,subcategory,brand,price_usd,image
+PT-PH-001,Tecno Spark 40 4G (4GB+128GB),"6.67in IPS LCD 120Hz, Helio G81, Android 15, side fingerprint, 5,200mAh (per listings)",Smartphones,Tecno,Tecno,146.00,images/PT-PH-001.svg
+PT-PH-002,Infinix Smart 20,Android 16 listed; other specs to be confirmed with supplier,Smartphones,Infinix,Infinix,163.50,images/PT-PH-002.svg
+PT-PH-003,Infinix Hot 60i 4G,"6.7in IPS 120Hz, Helio G81 Ultimate, 5,160mAh, 50MP (per listings)",Smartphones,Infinix,Infinix,196.00,images/PT-PH-003.svg
+PT-PH-004,Infinix Hot 70 4G,Newer model (listed July 2026); configurations vary,Smartphones,Infinix,Infinix,212.50,images/PT-PH-004.svg
+PT-PH-005,Itel City 200,Specs not captured; confirm with supplier,Smartphones,Itel,Itel,233.50,images/PT-PH-005.svg
+PT-PH-006,Samsung Galaxy A07 4G,Samsung entry 4G phone; specs to be confirmed,Smartphones,Samsung,Samsung,175.00,images/PT-PH-006.svg
+PT-PH-007,Samsung Galaxy M07 (4G),Samsung entry 4G phone; specs to be confirmed,Smartphones,Samsung,Samsung,163.50,images/PT-PH-007.svg
+PT-PH-008,Redmi 15C 4G,"6.9in 120Hz display, Helio G81 Ultra, 33W charging, 5,000-6,000mAh depending on listing",Smartphones,Redmi,Redmi (Xiaomi),186.50,images/PT-PH-008.svg
+PT-PH-009,Redmi A7 Pro 4G,Entry Redmi 4G; specs to be confirmed,Smartphones,Redmi,Redmi (Xiaomi),169.00,images/PT-PH-009.svg
+PT-AC-001,"Oraimo PowerNova L11 OPB-7103C 10,000mAh 22.5W","Built-in Type-C cable, 22.5W fast charge",Phone Accessories,Power banks,Oraimo,34.50,images/PT-AC-001.svg
+PT-AC-002,"Oraimo Slice Link OPB-P5101 10,000mAh 12W","Slim, built-in Type-C and Micro-USB cables, USB-A out 5V 2.4A",Phone Accessories,Power banks,Oraimo,38.50,images/PT-AC-002.svg
+PT-AC-003,"Oraimo Traveler 15 Flash 20,000mAh 15W","20,000mAh, 15W",Phone Accessories,Power banks,Oraimo,56.50,images/PT-AC-003.svg
+PT-AC-004,"Oraimo PowerNova QF1 27,000mAh 22.5W","27,000mAh, 22.5W",Phone Accessories,Power banks,Oraimo,55.00,images/PT-AC-004.svg
+PT-AC-005,Oraimo USB Type-C Cable OCD-C53,"Type-C cable, 2A, copper core",Phone Accessories,Cables,Oraimo,14.00,images/PT-AC-005.svg
+PT-AC-006,Oraimo Lightning Cable OCD-L21,Lightning cable for iPhone,Phone Accessories,Cables,Oraimo,16.50,images/PT-AC-006.svg
+PT-AC-007,Oraimo Micro-USB Charger,Micro-USB wall charger with cable,Phone Accessories,Chargers,Oraimo,19.50,images/PT-AC-007.svg
+PT-AC-008,Oraimo HyperGaN 65W Wall Charger Kit,"65W GaN charger kit, can charge laptops",Phone Accessories,Chargers,Oraimo,68.50,images/PT-AC-008.svg
+PT-AC-009,Oraimo Car Charger OCC 910,Car charger,Phone Accessories,Chargers,Oraimo,23.50,images/PT-AC-009.svg
+PT-AC-010,Oraimo AirBuds 4 ENC True Wireless Earbuds,"TWS earbuds, ENC, up to 38h playtime (per listing)",Phone Accessories,Earphones,Oraimo,41.50,images/PT-AC-010.svg
+PT-AC-011,Oraimo SpaceBuds True Wireless Earbuds,TWS earbuds,Phone Accessories,Earphones,Oraimo,71.50,images/PT-AC-011.svg
+PT-AC-012,Oraimo BoomPop Lite OHP-317 headphones,Headphones (confirm wired/wireless type),Phone Accessories,Earphones,Oraimo,34.50,images/PT-AC-012.svg
+PT-AC-013,JBL Go 3 waterproof Bluetooth speaker,Portable waterproof speaker,Phone Accessories,Bluetooth speakers,JBL,92.50,images/PT-AC-013.svg
+PT-SP-001,LCD complete: Tecno Spark 30 (KL6),Complete LCD with touch,Spare Parts,LCD screens,Tecno,15.50,images/PT-SP-001.svg
+PT-SP-002,LCD complete: Tecno Spark 9 / Spark 8C (KG5K/KG5J/KG5P),Complete LCD with touch,Spare Parts,LCD screens,Tecno,12.50,images/PT-SP-002.svg
+PT-SP-003,"LCD Crown: Infinix Smart 9 / Hot 50i (X6532/X6531), Tecno Spark 30C / Go 1 (KL4/KL5), Itel A80",Crown original complete LCD,Spare Parts,LCD screens,Infinix/Tecno/Itel,15.50,images/PT-SP-003.svg
+PT-SP-004,"LCD Crown: Infinix Hot 30i / Smart 7 (X669/X6517), Tecno Pop 7 (BF6/BF7)",Crown original complete LCD,Spare Parts,LCD screens,Infinix/Tecno,15.50,images/PT-SP-004.svg
+PT-SP-005,"LCD Crown: Tecno Spark 20 (KJ5/BG6), Infinix Hot 40i (X6528/X6525/X6526)",Crown complete LCD,Spare Parts,LCD screens,Tecno/Infinix,14.00,images/PT-SP-005.svg
+PT-SP-006,LCD Crown: Tecno Spark Go 2 / Pop 10 (KM4),Crown complete LCD; page also lists Pop 10 Pro (KM5H/KM4K) and Spark 40 (KM5),Spare Parts,LCD screens,Tecno,16.50,images/PT-SP-006.svg
+PT-SP-007,LCD complete: Samsung A04E (A042F),Complete LCD with touch,Spare Parts,LCD screens,Samsung,12.50,images/PT-SP-007.svg
+PT-SP-008,LCD complete: Redmi A7 / A5 / Poco C71,Complete LCD with touch,Spare Parts,LCD screens,Redmi (Xiaomi),15.50,images/PT-SP-008.svg
+PT-SP-009,Battery Tecno L5 [BL-50AT],Replacement battery,Spare Parts,Batteries,Tecno,7.00,images/PT-SP-009.svg
+PT-SP-010,Battery Tecno L8 [BL-50CT],Replacement battery,Spare Parts,Batteries,Tecno,8.50,images/PT-SP-010.svg
+PT-SP-011,Battery Tecno W4 [AW875A],Replacement battery,Spare Parts,Batteries,Tecno,8.50,images/PT-SP-011.svg
+PT-SP-012,Back cover Tecno Spark Go 3 (KN3),Replacement back cover,Spare Parts,Back covers,Tecno,5.50,images/PT-SP-012.svg
+PT-SP-013,Back cover Tecno Spark Go 2 (KM4),Replacement back cover,Spare Parts,Back covers,Tecno,8.50,images/PT-SP-013.svg
+PT-SP-014,Back cover Infinix X6815,Replacement back cover,Spare Parts,Back covers,Infinix,4.50,images/PT-SP-014.svg
+PT-SP-015,Power switch and volume flex Tecno Spark Go 2 (KM4),Power and volume button flex,Spare Parts,Power / volume flex,Tecno,1.50,images/PT-SP-015.svg
+PT-SP-016,SIM holder Tecno Spark Go 1 (KL4),SIM card tray,Spare Parts,SIM trays,Tecno,1.50,images/PT-SP-016.svg
+PT-SP-017,SIM holder Tecno Spark Go 2 (KM4),SIM card tray,Spare Parts,SIM trays,Tecno,2.50,images/PT-SP-017.svg
+PT-SP-018,Main camera Infinix X572,Rear camera module,Spare Parts,Cameras,Infinix,7.00,images/PT-SP-018.svg
+PT-SP-019,Tool 8-in-1 opener,Screen opening and teardown tool kit,Spare Parts,Tools,Generic,5.50,images/PT-SP-019.svg
+PT-SP-020,Tool kit 9212 set,Repair tool kit set,Spare Parts,Tools,Generic,5.50,images/PT-SP-020.svg
+PT-GD-001,Oraimo Watch 5 smartwatch,Smartwatch,Gadgets,Smartwatches,Oraimo,59.50,images/PT-GD-001.svg
+PT-GD-002,Oraimo Watch Nova R smartwatch,Smartwatch,Gadgets,Smartwatches,Oraimo,59.50,images/PT-GD-002.svg
+PT-GD-003,Ultra Y16 smartwatch (4 straps),Unbranded smartwatch with 4 straps,Gadgets,Smartwatches,Unbranded,32.00,images/PT-GD-003.svg
+PT-GD-004,SanDisk Ultra 64GB microSD Class 10 (UHS-I),"microSDXC, Class 10",Gadgets,Memory cards,SanDisk,26.50,images/PT-GD-004.svg
+PT-GD-005,SanDisk Ultra Dual Drive Luxe USB-C 64GB,"USB-C and USB-A, USB 3.1",Gadgets,Flash drives,SanDisk,33.00,images/PT-GD-005.svg
+PT-CP-001,Logitech M171 Wireless Optical Mouse,2.4GHz wireless mouse,Computer Accessories,Mice,Logitech,20.50,images/PT-CP-001.svg
+PT-CP-002,HP Wireless 2.4G Optical Mouse,2.4GHz wireless mouse,Computer Accessories,Mice,HP,8.00,images/PT-CP-002.svg
+PT-CP-003,HP X1000 Wired Optical Mouse,USB 2.0 wired mouse,Computer Accessories,Mice,HP,22.00,images/PT-CP-003.svg
+PT-CP-004,HP Pavilion replacement laptop charger,Replacement charger for HP Pavilion,Computer Accessories,Laptop chargers,HP,19.50,images/PT-CP-004.svg
